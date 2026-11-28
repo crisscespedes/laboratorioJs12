@@ -221,7 +221,8 @@ for(let i = 0;i<c;i++){
         fila += " *";
     }
     console.log(fila);
-}     
+}   
+  
 
 
     
